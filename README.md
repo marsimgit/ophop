@@ -1,6 +1,8 @@
 # ophop
 A lightweight, single-file PHP script that achieves what complex solutions do, without unnecessary code, dependencies, or overengineering.
 
+![Screenshot](screenshot.png)
+
 # Simple PHP Dashboard
 
 **A simple, lightweight web dashboard built with a single PHP file.**
