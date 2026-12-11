@@ -1,0 +1,146 @@
+[
+    {
+        "descrizione": "Proxmox - pve1",
+        "icona": "dashboard-icons/png/proxmox.png",
+        "categoria": "Homelab",
+        "ordinamento": 1,
+        "enabled": 1,
+        "url": "https://pve1.appsrv.duckdns.org/"
+    },
+    {
+        "descrizione": "Proxmox - pve2",
+        "icona": "dashboard-icons/png/proxmox.png",
+        "categoria": "Homelab",
+        "ordinamento": 2,
+        "enabled": 1,
+        "url": "https://pve2.appsrv.duckdns.org/"
+    },
+    {
+        "descrizione": "Proxmox - pve3",
+        "icona": "dashboard-icons/png/proxmox.png",
+        "categoria": "Homelab",
+        "ordinamento": 3,
+        "enabled": 1,
+        "url": "https://pve3.appsrv.duckdns.org/"
+    },
+    {
+        "descrizione": "wled",
+        "icona": "dashboard-icons/png/wled.png",
+        "categoria": "Homelab",
+        "ordinamento": 4,
+        "enabled": 1,
+        "url": "http://10.0.0.46/"
+    },
+    {
+        "descrizione": "INGV Terremoti",
+        "icona": "custom-icons/png/ingv.png",
+        "categoria": "Homelab",
+        "ordinamento": 5,
+        "enabled": 1,
+        "url": "https://terremoti.ingv.it/"
+    },
+    {
+        "descrizione": "Calibre-Web",
+        "icona": "dashboard-icons/png/calibre-web.png",
+        "categoria": "Homelab",
+        "ordinamento": 12,
+        "enabled": 1,
+        "url": "https://calibre.appsrv.duckdns.org/"
+    },
+    {
+        "descrizione": "Immich",
+        "icona": "dashboard-icons/png/immich.png",
+        "categoria": "Homelab",
+        "ordinamento": 6,
+        "enabled": 1,
+        "url": "http://10.0.0.125:2283/photos"
+    },
+    {
+        "descrizione": "Karakeep",
+        "icona": "dashboard-icons/png/hoarder.png",
+        "categoria": "Homelab",
+        "ordinamento": 7,
+        "enabled": 1,
+        "url": "http://10.0.0.110:3000"
+    },
+    {
+        "descrizione": "Glance",
+        "icona": "dashboard-icons/png/glance.png",
+        "categoria": "Homelab",
+        "ordinamento": 8,
+        "enabled": 1,
+        "url": "http://dve.station"
+    },
+    {
+        "descrizione": "Jellyfin",
+        "icona": "dashboard-icons/png/jellyfin.png",
+        "categoria": "Homelab",
+        "ordinamento": 9,
+        "enabled": 1,
+        "url": "http://10.0.0.24:8096/"
+    },
+    {
+        "descrizione": "OMV",
+        "icona": "dashboard-icons/png/openmediavault.png",
+        "categoria": "Homelab",
+        "ordinamento": 11,
+        "enabled": 1,
+        "url": "http://10.0.0.24"
+    },
+    {
+        "descrizione": "Transmission [nas]",
+        "icona": "dashboard-icons/png/transmission.png",
+        "categoria": "Homelab",
+        "ordinamento": 12,
+        "enabled": 1,
+        "url": "http://10.0.0.24:9091"
+    },
+    {
+        "descrizione": "Transmission [pi4]",
+        "icona": "dashboard-icons/png/transmission.png",
+        "categoria": "Homelab",
+        "ordinamento": 12,
+        "enabled": 1,
+        "url": "http://10.0.0.10:9091"
+    },
+    {
+        "descrizione": "News",
+        "icona": "dashboard-icons/png/freshrss.png",
+        "categoria": "Homelab",
+        "ordinamento": 9,
+        "enabled": 1,
+        "url": "https://freshrss.appsrv.duckdns.org"
+    },
+    {
+        "descrizione": "Flightradar 24",
+        "icona": "",
+        "categoria": "Homelab",
+        "ordinamento": 10,
+        "enabled": 1,
+        "url": "http://10.0.0.10:8754/"
+    },
+    {
+        "descrizione": "CHANGEDETECTION.IO",
+        "icona": "dashboard-icons/png/changedetection.png",
+        "categoria": "Homelab",
+        "ordinamento": 11,
+        "enabled": 1,
+        "url": "http://10.0.0.10:5000"
+    },
+    {
+        "descrizione": "Gitea",
+        "icona": "dashboard-icons/png/gitea.png",
+        "categoria": "Homelab",
+        "ordinamento": 12,
+        "enabled": 1,
+        "url": "http://10.0.0.119:3000"
+    },
+    {
+        "descrizione": "Gitea [NAS]",
+        "icona": "dashboard-icons/png/gitea.png",
+        "categoria": "Homelab",
+        "ordinamento": 13,
+        "enabled": 1,
+        "url": "http://nas.station:3000"
+    }
+]
